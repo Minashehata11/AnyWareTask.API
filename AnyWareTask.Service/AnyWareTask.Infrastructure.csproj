@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="GridLab.Abp.Caching.StackExchangeRedis" Version="9.3.2.351" />
+  </ItemGroup>
+
+  <ItemGroup>
+
+    <ProjectReference Include="..\AnyWareTask.Data\AnyWareTask.Domain.csproj" />
+
+    <ProjectReference Include="..\AnyWareTask.Repository\AnyWareTask.Application.csproj" />
+  </ItemGroup>
+
+</Project>
